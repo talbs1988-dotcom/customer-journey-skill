@@ -14,23 +14,19 @@
 3. **בנייה בפועל** — Claude בונה את האוטומציות, ההודעות והנהלים, שלב אחרי שלב,
    ומחבר הכול ל-CRM שלכם (ואם אין — מקים אחד פשוט).
 
-## התקנה — דרך 1: פקודה בטרמינל (Mac)
+## התקנה (פעם אחת, דקה)
 
-מדביקים את השורה הזאת בטרמינל ומקישים Enter:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/talbs1988-dotcom/customer-journey-skill/main/install.sh | bash
-```
-
-## התקנה — דרך 2: בלי טרמינל בכלל (Mac / Windows)
-
-מדביקים ל-Claude Code את ההודעה הזאת:
+פותחים את Claude Code, מעתיקים את ההודעה הזאת, מדביקים בצ'אט ומקישים Enter:
 
 ```
-תתקין לי סקיל: צור תיקייה בשם customer-journey-builder בתוך תיקיית הסקילים
-של Claude ‏(~/.claude/skills/), הורד לתוכה את הקובץ הזה ושמור אותו בשם SKILL.md:
+תתקין לי סקיל בשם customer-journey-builder:
+צור את התיקייה customer-journey-builder בתוך תיקיית הסקילים של Claude
+(‎~/.claude/skills/‎), הורד את הקובץ מהכתובת הבאה, שמור אותו שם בשם SKILL.md,
+ואשר לי שהסקיל מותקן:
 https://raw.githubusercontent.com/talbs1988-dotcom/customer-journey-skill/main/customer-journey-builder/SKILL.md
 ```
+
+עובד ב-Mac וב-Windows — Claude עושה את כל העבודה לבד.
 
 ## הפעלה
 
