@@ -16,14 +16,10 @@
 
 ## התקנה (פעם אחת, דקה)
 
-פותחים את Claude Code, מעתיקים את ההודעה הזאת, מדביקים בצ'אט ומקישים Enter:
+פותחים את Claude Code, מעתיקים את השורה הזאת (יש כפתור העתקה בפינת התיבה), מדביקים **בצ'אט** ומקישים Enter:
 
 ```
-תתקין לי סקיל בשם customer-journey-builder:
-צור את התיקייה customer-journey-builder בתוך תיקיית הסקילים של Claude
-(‎~/.claude/skills/‎), הורד את הקובץ מהכתובת הבאה, שמור אותו שם בשם SKILL.md,
-ואשר לי שהסקיל מותקן:
-https://raw.githubusercontent.com/talbs1988-dotcom/customer-journey-skill/main/customer-journey-builder/SKILL.md
+תתקין לי סקיל: הורד את הקובץ https://raw.githubusercontent.com/talbs1988-dotcom/customer-journey-skill/main/customer-journey-builder/SKILL.md ושמור אותו בשם SKILL.md בתיקייה ~/.claude/skills/customer-journey-builder/ ואשר לי שהסקיל הותקן
 ```
 
 עובד ב-Mac וב-Windows — Claude עושה את כל העבודה לבד.
